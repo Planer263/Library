@@ -21,5 +21,5 @@ Settings -> Pages -> Deploy from branch -> / (root). Open the resulting URL.
 Add an entry to the GAMES array in index.html, then add the three-line bridge to your game:
 read ?gl, ?host/?code (create a party with that code) or ?join (retry-join that code). See the
 "Game Library bridge" block at the end of the scripts in the two included games.
-
-- games/rocketgoal.html         Fullscreen iframe of https://rocketgoal.io/ (no party auto-join; the site has its own rooms)
+- games/rocketgoal.html         Fullscreen iframe of https://rocketgoal.io/ (no party auto-join)
+- games/henhouse-siege.html      Henhouse Siege co-op wave defence (PeerJS host-authoritative, up to 8 players)
