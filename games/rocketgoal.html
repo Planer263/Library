@@ -16,5 +16,5 @@ iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#000}
 <div id="tools" class="pill"><button id="fs">Fullscreen</button><a href="https://rocketgoal.io/" target="_blank" rel="noopener">Open in new tab</a></div>
 <script>
 try{var s=JSON.parse(sessionStorage.getItem('gl_session')||'null');if(s&&s.party)document.getElementById('glBack').textContent='\u2190 Game Library \u00b7 Party '+s.party}catch(e){}
-document.getElementById('fs').onclick=function(){var d=document.documentElement;(document.fullscreenElement?document.exitFullscreen():d.requestFullscreen&&d.requestFullscreen()).catch&&0};
+document.getElementById('fs').onclick=function(){var d=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(d.requestFullscreen)d.requestFullscreen();};
 </script></body></html>

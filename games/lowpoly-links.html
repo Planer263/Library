@@ -842,8 +842,8 @@ function step(b,h,sim){
  if(F.unlove>0){if(cd<3&&cd>.01){b.vx-=cx/cd*16*h;b.vz-=cz/cd*16*h}}
  else if(!air){const R2=mag?4:.75;if(cd<R2&&(sp<(mag?12:4))&&cd>.001){const f=mag?22:6;b.vx+=cx/cd*f*h;b.vz+=cz/cd*f*h}}
  b.x+=b.vx*h;b.z+=b.vz*h;
- if(!S.ghost){for(const s of G.segs)hitSeg(b,s[0],s[1],s[2],s[3]);
-  {const dn=dynSegs();for(let i=0;i<dn;i++){const q=DSB[i];hitSeg(b,q[0],q[1],q[2],q[3])}}
+ if(!S.ghost){const wc=air&&b.y>.8;if(!wc)for(const s of G.segs)hitSeg(b,s[0],s[1],s[2],s[3]);
+  if(!wc){const dn=dynSegs();for(let i=0;i<dn;i++){const q=DSB[i];hitSeg(b,q[0],q[1],q[2],q[3])}}
   if(!air||b.y<.8)for(const c of G.circ)hitCirc(b,c);
   if(!air&&inR(H.haz,b.x,b.z)&&!onBridge(b.x,b.z))return 1}
  if(!air&&CR<.33&&F.unlove<=0&&cd<.42&&sp<((mag?3:0)+5+9*(1-cd/.42)))return 2;
