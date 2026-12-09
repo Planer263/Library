@@ -62,6 +62,8 @@ main{position:relative;z-index:1;display:flex;gap:22px;padding:0 28px 40px;align
 <script>
 /* =============== GAME REGISTRY — add new games here =============== */
 const GAMES=[
+ {id:'chess',name:'Grandmaster Chess',icon:'♞',tag:'STRATEGY · RANKED',path:'games/chess.html',players:'1–2 players + spectators',
+  desc:'Full chess with 6 bots (400–2050), Elo ranking, puzzles, clocks, unlockable boards and piece sets. In a party the leader plays the first member; everyone else spectates live.',grad:'linear-gradient(135deg,#7c8cff,#2b3158 55%,#ffd24d)'},
  {id:'void',name:'Void Runner 3D',icon:'🚀',tag:'3D SPACE SHOOTER',path:'games/voidrunner.html',players:'1 player (solo run)',
   desc:'Full-3D rail shooter: blast asteroids, outfly drone squadrons, thread energy gates, dodge laser walls and destroy a boss each sector. Needs WebGL.',grad:'linear-gradient(135deg,#4fd9ff,#a66bff 55%,#ff5e9e)'},
  {id:'bump',name:'Bump Royale',icon:'💥',tag:'PARTY BRAWLER',path:'games/bumproyale.html',players:'2-8 players (bots fill seats)',
